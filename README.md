@@ -304,7 +304,7 @@ HTTPS는 현재 TCP 443 전용으로 운영하며 HTTP 80 → HTTPS redirect는 
 
 | Category | Technology |
 | --- | --- |
-| Runtime | Node.js 24 LTS |
+| Runtime | Node.js 26 LTS |
 | Language | TypeScript |
 | Backend | Fastify 5.x |
 | Database | PostgreSQL 18.x |
@@ -347,7 +347,7 @@ Phase 4B 운영 설정은 Git에서 제외된 `deploy/production.env`의 `ACME_E
 
 ### 요구사항
 
-- Node.js 24 LTS
+- Node.js 26 LTS
 - npm
 - Docker / Docker Compose
 
